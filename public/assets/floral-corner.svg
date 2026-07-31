@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+  <g fill="#B8892B" stroke="#B8892B">
+    <!-- Main curving stem -->
+    <path d="M235 5 Q220 18 200 40 Q178 65 150 95 Q120 128 88 155 Q58 180 30 200 Q15 210 5 235"
+          stroke-width="1.4" fill="none" opacity="0.7"/>
+
+    <!-- Secondary branch from top -->
+    <path d="M210 28 Q198 22 190 32" stroke-width="0.9" fill="none" opacity="0.5"/>
+    <!-- Leaf pair at branch 1 -->
+    <path d="M200 22 Q192 15 188 25 Q193 30 200 22" stroke="none" opacity="0.6"/>
+    <path d="M195 30 Q186 28 186 38 Q192 37 195 30" stroke="none" opacity="0.45"/>
+
+    <!-- Branch 2 -->
+    <path d="M172 58 Q158 48 148 60" stroke-width="0.9" fill="none" opacity="0.5"/>
+    <!-- Leaf pair at branch 2 -->
+    <path d="M162 50 Q153 42 149 54 Q155 58 162 50" stroke="none" opacity="0.55"/>
+    <path d="M155 58 Q145 56 144 67 Q151 65 155 58" stroke="none" opacity="0.4"/>
+
+    <!-- Branch 3 -->
+    <path d="M130 105 Q115 96 108 108" stroke-width="0.9" fill="none" opacity="0.45"/>
+    <!-- Leaf pair at branch 3 -->
+    <path d="M120 98 Q110 90 108 103 Q114 106 120 98" stroke="none" opacity="0.5"/>
+    <path d="M114 106 Q104 108 106 118 Q112 115 114 106" stroke="none" opacity="0.4"/>
+
+    <!-- Branch 4 -->
+    <path d="M78 148 Q64 140 58 152" stroke-width="0.8" fill="none" opacity="0.4"/>
+    <!-- Leaf at branch 4 -->
+    <path d="M68 142 Q58 135 56 148 Q62 150 68 142" stroke="none" opacity="0.5"/>
+
+    <!-- Branch 5 (lower) -->
+    <path d="M40 190 Q28 185 24 195" stroke-width="0.7" fill="none" opacity="0.35"/>
+    <!-- Leaf at branch 5 -->
+    <path d="M32 186 Q24 180 22 192 Q28 193 32 186" stroke="none" opacity="0.45"/>
+
+    <!-- Berry/dot accents along the vine -->
+    <circle cx="195" cy="36" r="2.5" stroke="none" opacity="0.4"/>
+    <circle cx="152" cy="65" r="2" stroke="none" opacity="0.35"/>
+    <circle cx="112" cy="114" r="2.5" stroke="none" opacity="0.3"/>
+    <circle cx="60" cy="157" r="2" stroke="none" opacity="0.35"/>
+    <circle cx="25" cy="200" r="2" stroke="none" opacity="0.3"/>
+
+    <!-- Tiny top accent -->
+    <path d="M228 10 Q222 5 220 14 Q224 15 228 10" stroke="none" opacity="0.5"/>
+    <!-- Tiny bottom accent -->
+    <path d="M12 225 Q6 222 6 232 Q10 230 12 225" stroke="none" opacity="0.4"/>
+
+    <!-- Wispy tendril near top -->
+    <path d="M218 20 Q225 15 230 18" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <!-- Wispy tendril near bottom -->
+    <path d="M18 215 Q12 220 8 218" stroke-width="0.5" fill="none" opacity="0.25"/>
+  </g>
+</svg>
