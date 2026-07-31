@@ -3,29 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Christina & Gayos | Engagement Invitation</title>
+<title>Christina &amp; Gayos | Engagement Invitation</title>
 
-<!-- ===== REPLACE THIS URL after your first Vercel deploy ===== -->
-<meta property="og:title" content="Christina & Gayos | Engagement Invitation">
-<meta property="og:description" content="You are invited to the engagement of Christina & Gayos — 9th September 2026.">
-<meta property="og:image" content="https://REPLACE-WITH-YOUR-VERCEL-URL.vercel.app/og-image.png">
+<meta property="og:title" content="Christina &amp; Gayos | Engagement Invitation">
+<meta property="og:description" content="You are invited to the engagement of Christina &amp; Gayos — 9th September 2026.">
+<meta property="og:image" content="https://cg-engagement-invite.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://cg-engagement-invite.vercel.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<!-- ============================================================ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ivory:#FAF6EE;
-    --ivory-deep:#F3ECDD;
+    --ivory:#FBF8F1;
+    --ivory-deep:#F5F0E5;
     --ink:#2B2620;
     --ink-soft:#5A5044;
     --gold:#B8892B;
     --gold-soft:#D9B872;
+    --sage:#93A484;
     --wine:#6E2A35;
-    --line: rgba(184,137,43,0.35);
+    --line: rgba(184,137,43,0.3);
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
@@ -33,148 +35,169 @@
     background:var(--ivory);
     color:var(--ink);
     font-family:'EB Garamond', serif;
-    font-size:18px;
-    line-height:1.6;
-    overflow-x:hidden;
+    font-size:18px; line-height:1.6; overflow-x:hidden;
   }
   ::selection{background:var(--gold-soft); color:var(--ink);}
   .display{ font-family:'Cormorant Garamond', serif; }
-  .caps{ font-family:'Cinzel', serif; letter-spacing:0.22em; text-transform:uppercase; }
-
-  .frame::before{
-    content:""; position:fixed; inset:10px;
-    border:1px solid var(--line); pointer-events:none; z-index:5;
-  }
-  .frame::after{
-    content:""; position:fixed; inset:16px;
-    border:1px solid rgba(184,137,43,0.18); pointer-events:none; z-index:5;
-  }
-  @media (max-width:600px){
-    .frame::before{inset:6px;} .frame::after{inset:10px;}
-  }
 
   section{
-    position:relative; padding:6rem 1.5rem; max-width:640px;
-    margin:0 auto; text-align:center;
+    position:relative; padding:5.5rem 1.5rem; max-width:640px;
+    margin:0 auto; text-align:center; overflow:hidden;
+  }
+  section > .reveal{ position:relative; z-index:2; }
+
+  /* ---------- shared floral pieces ---------- */
+  .divider-img{
+    display:block; width:min(230px, 62%); height:auto;
+    margin:1.3rem auto; mix-blend-mode:multiply;
+  }
+  .watermark{
+    position:absolute; pointer-events:none; z-index:0;
+    mix-blend-mode:multiply; opacity:0.13;
+  }
+  .wm-centre{
+    top:50%; left:50%; transform:translate(-50%,-50%);
+    width:min(560px, 118%); height:auto;
+  }
+  .wm-corner{
+    bottom:-8%; right:-14%; width:min(340px, 62%);
+    height:auto; opacity:0.10;
+  }
+  .wm-flip{
+    top:-10%; left:50%; transform:translateX(-50%) scaleY(-1);
+    width:min(520px, 112%); height:auto; opacity:0.16;
   }
 
-  .rule{
-    width:60px; height:1px;
-    background:linear-gradient(to right, transparent, var(--gold), transparent);
-    margin:1.5rem auto;
-  }
-
-  /* ---------- HERO ---------- */
+  /* ---------- HERO as an invitation card ---------- */
   .hero{
     min-height:100svh; display:flex; flex-direction:column;
     align-items:center; justify-content:center;
-    padding-top:4rem; padding-bottom:4rem;
+    padding:2.2rem 1rem 3rem; max-width:none;
   }
-  .eyebrow{ font-size:0.72rem; color:var(--gold); opacity:0; animation:riseIn 1s ease forwards; animation-delay:0.2s; }
+  .invite-card{
+    position:relative; width:min(560px, 94vw); margin:0 auto;
+    container-type:inline-size;
+    filter:drop-shadow(0 10px 34px rgba(90,80,68,0.10));
+  }
+  .card-art{ width:100%; height:auto; display:block; }
+  .card-content{
+    position:absolute; inset:0; z-index:2;
+    display:flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    text-align:center; padding:16% 12%;
+  }
 
-  .monogram{ width:150px; height:auto; margin:2rem auto 1.6rem; opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.4s; }
-  .monogram svg{ width:100%; height:auto; display:block; }
-
+  .eyebrow{
+    font-family:'Cinzel', serif; text-transform:uppercase;
+    letter-spacing:0.22em; color:var(--gold);
+    font-size:9px; font-size:2.1cqw;
+    opacity:0; animation:riseIn 1s ease forwards; animation-delay:0.3s;
+  }
+  .monogram{
+    width:34%; margin:4% auto 3%;
+    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.5s;
+  }
+  .mono-svg{ width:100%; height:auto; display:block; }
   .names{
     font-family:'Cormorant Garamond', serif; font-weight:500;
-    font-size:clamp(2.6rem, 9vw, 4.4rem); line-height:1.05;
-    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.6s;
+    font-size:34px; font-size:10.5cqw; line-height:1.06;
+    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.7s;
   }
-  .amp{ display:block; font-style:italic; font-size:0.55em; color:var(--gold); margin:0.15em 0; }
-
+  .amp{ display:block; font-style:italic; font-size:0.5em; color:var(--gold); margin:0.1em 0; }
   .subtitle{
-    font-size:0.95rem; color:var(--ink-soft); letter-spacing:0.06em; margin-top:1rem;
-    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.85s;
+    color:var(--ink-soft); margin-top:4%;
+    font-size:12px; font-size:2.9cqw; line-height:1.5;
+    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:0.9s;
   }
   .hero-date{
-    margin-top:2.2rem; font-family:'Cinzel', serif; letter-spacing:0.28em; font-size:0.82rem;
-    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:1.05s;
+    font-family:'Cinzel', serif; letter-spacing:0.26em; margin-top:6%;
+    font-size:10px; font-size:2.5cqw;
+    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:1.1s;
   }
   .hero-venue{
-    margin-top:0.6rem; font-size:0.92rem; color:var(--ink-soft);
-    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:1.2s;
+    color:var(--ink-soft); margin-top:2%;
+    font-size:11px; font-size:2.7cqw;
+    opacity:0; animation:riseIn 1.1s ease forwards; animation-delay:1.25s;
   }
   .scroll-cue{
-    position:absolute; bottom:2.2rem; left:50%; transform:translateX(-50%);
-    font-size:0.68rem; letter-spacing:0.2em; color:var(--ink-soft);
-    display:flex; flex-direction:column; align-items:center; gap:0.5rem;
+    margin-top:2rem; font-size:0.66rem; letter-spacing:0.2em; color:var(--ink-soft);
+    display:flex; flex-direction:column; align-items:center; gap:0.45rem;
     opacity:0; animation:riseIn 1s ease forwards, bob 2.4s ease-in-out infinite;
-    animation-delay:1.5s, 2.5s;
+    animation-delay:1.6s, 2.6s;
   }
-  @keyframes riseIn{ from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:translateY(0);} }
-  @keyframes bob{ 0%,100%{transform:translate(-50%,0);} 50%{transform:translate(-50%,6px);} }
+  @keyframes riseIn{ from{opacity:0; transform:translateY(14px);} to{opacity:1; transform:translateY(0);} }
+  @keyframes bob{ 0%,100%{transform:translateY(0);} 50%{transform:translateY(6px);} }
 
   .reveal{ opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; }
   .reveal.is-visible{ opacity:1; transform:translateY(0); }
 
+  /* ---------- shared type ---------- */
+  .eyebrow-s{ font-family:'Cinzel', serif; font-size:0.7rem; letter-spacing:0.26em; color:var(--gold); text-transform:uppercase; }
+  .heading{ font-family:'Cormorant Garamond', serif; font-weight:500; font-size:clamp(1.9rem, 6vw, 2.5rem); margin-top:0.5rem; }
+
   /* ---------- COUNTDOWN ---------- */
-  .countdown-label{ font-family:'Cinzel', serif; font-size:0.72rem; letter-spacing:0.28em; color:var(--gold); }
-  .countdown-title{ font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.6rem; color:var(--ink-soft); margin-top:0.4rem; }
-  .countdown-grid{ display:flex; justify-content:center; gap:clamp(0.8rem, 4vw, 2.2rem); margin-top:2.4rem; flex-wrap:wrap; }
+  .countdown-title{ font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.5rem; color:var(--ink-soft); margin-top:0.3rem; }
+  .countdown-grid{ display:flex; justify-content:center; gap:clamp(0.8rem, 4vw, 2.2rem); margin-top:1rem; flex-wrap:wrap; }
   .count-unit{ min-width:64px; }
-  .count-num{ font-family:'Cormorant Garamond', serif; font-weight:600; font-size:clamp(2.2rem, 7vw, 3.2rem); font-variant-numeric: tabular-nums; }
-  .count-tag{ margin-top:0.3rem; font-size:0.66rem; letter-spacing:0.2em; color:var(--ink-soft); font-family:'Cinzel', serif; }
+  .count-num{ font-family:'Cormorant Garamond', serif; font-weight:600; font-size:clamp(2.2rem, 7vw, 3.2rem); font-variant-numeric:tabular-nums; }
+  .count-tag{ margin-top:0.25rem; font-size:0.64rem; letter-spacing:0.2em; color:var(--ink-soft); font-family:'Cinzel', serif; }
   .count-sep{ font-family:'Cormorant Garamond', serif; font-size:clamp(2.2rem, 7vw, 3.2rem); color:var(--gold-soft); }
 
   /* ---------- VERSE ---------- */
   .verse-section{ background:var(--ivory-deep); }
-  .verse-mark{ font-family:'Cormorant Garamond', serif; font-size:3.4rem; color:var(--gold-soft); line-height:0.4; margin-bottom:1rem; }
-  .verse-text{ font-family:'Cormorant Garamond', serif; font-style:italic; font-size:clamp(1.4rem, 4.4vw, 1.9rem); line-height:1.5; }
-  .verse-ref{ margin-top:1.2rem; font-family:'Cinzel', serif; font-size:0.72rem; letter-spacing:0.2em; color:var(--gold); }
+  .verse-mark{ font-family:'Cormorant Garamond', serif; font-size:3.2rem; color:var(--gold-soft); line-height:0.4; margin-bottom:0.9rem; }
+  .verse-text{ font-family:'Cormorant Garamond', serif; font-style:italic; font-size:clamp(1.4rem, 4.4vw, 1.85rem); line-height:1.5; }
+  .verse-ref{ margin-top:1.1rem; font-family:'Cinzel', serif; font-size:0.7rem; letter-spacing:0.2em; color:var(--gold); }
 
-  /* ---------- INVITATION ---------- */
-  .invite-eyebrow{ font-family:'Cinzel', serif; font-size:0.72rem; letter-spacing:0.28em; color:var(--gold); }
-  .invite-heading{ font-family:'Cormorant Garamond', serif; font-weight:500; font-size:clamp(1.9rem, 6vw, 2.6rem); margin-top:0.6rem; }
-  .invite-body{ margin-top:1.4rem; color:var(--ink-soft); font-size:1.02rem; max-width:480px; margin-left:auto; margin-right:auto; }
-  .invite-names{ margin-top:1.6rem; font-family:'Cormorant Garamond', serif; font-size:1.5rem; }
-
-  .details-card{ margin-top:2.6rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:2rem 0; }
-  .detail-row{ margin-bottom:1.3rem; } .detail-row:last-child{ margin-bottom:0; }
-  .detail-label{ font-family:'Cinzel', serif; font-size:0.64rem; letter-spacing:0.22em; color:var(--gold); margin-bottom:0.35rem; }
+  /* ---------- DETAILS ---------- */
+  .invite-body{ margin-top:0.9rem; color:var(--ink-soft); font-size:1.02rem; max-width:470px; margin-left:auto; margin-right:auto; }
+  .invite-names{ margin-top:0.9rem; font-family:'Cormorant Garamond', serif; font-size:1.45rem; }
+  .details-card{ margin-top:1.5rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:1.9rem 0; }
+  .detail-row{ margin-bottom:1.25rem; } .detail-row:last-child{ margin-bottom:0; }
+  .detail-label{ font-family:'Cinzel', serif; font-size:0.62rem; letter-spacing:0.22em; color:var(--gold); margin-bottom:0.3rem; }
   .detail-value{ font-size:1.05rem; }
   .detail-sub{ font-size:0.92rem; color:var(--ink-soft); }
 
-  .btn-row{ display:flex; gap:0.9rem; justify-content:center; flex-wrap:wrap; margin-top:2rem; }
+  .btn-row{ display:flex; gap:0.9rem; justify-content:center; flex-wrap:wrap; margin-top:1.8rem; }
   .btn{
-    display:inline-block; padding:0.85rem 2rem; border:1px solid var(--gold);
+    display:inline-block; padding:0.82rem 2rem; border:1px solid var(--gold);
     color:var(--wine); text-decoration:none; font-family:'Cinzel', serif;
-    font-size:0.66rem; letter-spacing:0.18em; transition:background 0.35s ease, color 0.35s ease;
-    background:transparent; cursor:pointer;
+    font-size:0.64rem; letter-spacing:0.18em; cursor:pointer; background:transparent;
+    transition:background 0.35s ease, color 0.35s ease;
   }
   .btn:hover{ background:var(--gold); color:var(--ivory); }
   .btn.solid{ background:var(--gold); color:var(--ivory); }
   .btn.solid:hover{ background:var(--wine); border-color:var(--wine); }
 
   /* ---------- FAMILIES ---------- */
-  .families-grid{ margin-top:2.4rem; display:grid; grid-template-columns:1fr; gap:2.6rem; }
+  .families-grid{ margin-top:1.2rem; display:grid; grid-template-columns:1fr; gap:2.4rem; }
   @media (min-width:560px){ .families-grid{ grid-template-columns:1fr 1fr; } }
-  .family-block .who{ font-family:'Cinzel', serif; font-size:0.64rem; letter-spacing:0.22em; color:var(--gold); margin-bottom:0.9rem; }
-  .family-block .parent-line{ font-family:'Cormorant Garamond', serif; font-size:1.25rem; margin-bottom:0.3rem; }
+  .who{ font-family:'Cinzel', serif; font-size:0.62rem; letter-spacing:0.22em; color:var(--gold); margin-bottom:0.8rem; }
+  .parent-line{ font-family:'Cormorant Garamond', serif; font-size:1.22rem; margin-bottom:0.25rem; }
 
-  /* ---------- WISHES WALL ---------- */
-  .wish-form{ margin-top:2.2rem; display:flex; flex-direction:column; gap:0.9rem; max-width:420px; margin-left:auto; margin-right:auto; }
+  /* ---------- WISHES ---------- */
+  .wish-form{ margin-top:1.4rem; display:flex; flex-direction:column; gap:0.85rem; max-width:420px; margin-left:auto; margin-right:auto; }
   .wish-form input, .wish-form textarea{
-    font-family:'EB Garamond', serif; font-size:1rem; padding:0.8rem 1rem;
-    border:1px solid var(--line); background:var(--ivory); color:var(--ink);
+    font-family:'EB Garamond', serif; font-size:1rem; padding:0.78rem 1rem;
+    border:1px solid var(--line); background:rgba(255,255,255,0.6); color:var(--ink);
     border-radius:0; outline:none;
   }
   .wish-form input:focus, .wish-form textarea:focus{ border-color:var(--gold); }
   .wish-form textarea{ resize:vertical; min-height:80px; }
-  .wish-status{ font-size:0.85rem; color:var(--ink-soft); min-height:1.2em; margin-top:0.6rem; }
+  .wish-status{ font-size:0.85rem; color:var(--ink-soft); min-height:1.2em; margin-top:0.3rem; }
   .wish-status.error{ color:var(--wine); }
-
-  .wishes-list{ margin-top:2.6rem; display:flex; flex-direction:column; gap:1.4rem; text-align:left; max-width:480px; margin-left:auto; margin-right:auto; }
-  .wish-card{ border-left:2px solid var(--gold-soft); padding:0.3rem 0 0.3rem 1.1rem; }
-  .wish-name{ font-family:'Cinzel', serif; font-size:0.68rem; letter-spacing:0.14em; color:var(--gold); }
-  .wish-msg{ font-family:'Cormorant Garamond', serif; font-size:1.15rem; margin-top:0.25rem; color:var(--ink); }
-  .wishes-empty{ margin-top:2rem; font-size:0.9rem; color:var(--ink-soft); font-style:italic; }
+  .wishes-list{ margin-top:2.2rem; display:flex; flex-direction:column; gap:1.3rem; text-align:left; max-width:470px; margin-left:auto; margin-right:auto; }
+  .wish-card{ border-left:2px solid var(--sage); padding:0.25rem 0 0.25rem 1.05rem; }
+  .wish-name{ font-family:'Cinzel', serif; font-size:0.66rem; letter-spacing:0.14em; color:var(--gold); }
+  .wish-msg{ font-family:'Cormorant Garamond', serif; font-size:1.13rem; margin-top:0.2rem; }
+  .wishes-empty{ margin-top:1.8rem; font-size:0.9rem; color:var(--ink-soft); font-style:italic; }
 
   /* ---------- FOOTER ---------- */
   .footer{ padding:5rem 1.5rem 4rem; }
-  .footer .monogram{ width:80px; opacity:1; animation:none; }
-  .footer-names{ font-family:'Cormorant Garamond', serif; font-size:1.7rem; margin-top:1rem; }
-  .footer-date{ font-family:'Cinzel', serif; font-size:0.66rem; letter-spacing:0.24em; color:var(--ink-soft); margin-top:0.6rem; }
-  .footer-note{ margin-top:2.4rem; font-size:0.78rem; color:var(--ink-soft); opacity:0.7; }
+  .footer .monogram{ width:110px; opacity:1; animation:none; margin:0 auto 0.4rem; }
+  .footer-names{ font-family:'Cormorant Garamond', serif; font-size:1.65rem; }
+  .footer-date{ font-family:'Cinzel', serif; font-size:0.64rem; letter-spacing:0.24em; color:var(--ink-soft); margin-top:0.5rem; }
+  .footer-note{ margin-top:1rem; font-size:0.78rem; color:var(--ink-soft); opacity:0.75; }
 
   @media (prefers-reduced-motion: reduce){
     *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
@@ -184,35 +207,31 @@
   }
 </style>
 </head>
-<body class="frame">
+<body>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="eyebrow caps">With the Blessing of the Lord</div>
-
-    <div class="monogram">
-      <svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg">
-        <g stroke="#B8892B" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M187.7,142.0 A78,92 -8 1,1 149.0,70.3"/>
-          <path d="M262.0,151.1 A68,80 -5 1,1 229.0,95.7"/>
-          <path d="M222,220 C248,238 278,228 281,196 C283,174 262,163 246,180"/>
-        </g>
-      </svg>
+    <div class="invite-card">
+      <img class="card-art" src="floral-hero.png" alt="Watercolour floral invitation">
+      <div class="card-content">
+        <div class="eyebrow">With the Blessing of the Lord</div>
+        <div class="monogram"><svg class="mono-svg" viewBox="0 0 1140 1017" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(22.0,609.0) scale(1,-1)"><path d="M248 -29Q195 -29 146.5 -13.5Q98 2 68.0 38.0Q38 74 38 135Q38 200 63.0 262.0Q88 324 130.0 377.5Q172 431 224 470Q270 505 330.5 527.0Q391 549 451 549Q476 549 498.0 545.5Q520 542 543 531Q563 522 575.0 508.5Q587 495 587 478Q587 476 587.0 473.0Q587 470 586 468Q582 452 567.5 431.5Q553 411 545 389Q544 385 534.0 382.5Q524 380 526 384Q534 397 538.5 416.0Q543 435 543 454Q543 468 540.5 480.5Q538 493 532 502Q522 520 501.0 527.0Q480 534 456 534Q433 534 410.0 529.0Q387 524 370 518Q312 497 259 452Q212 411 175.5 357.0Q139 303 118.0 246.0Q97 189 97 137Q97 84 120.0 53.0Q143 22 180.0 9.0Q217 -4 260 -4Q298 -4 335.5 4.0Q373 12 404 24Q457 44 499.5 73.0Q542 102 579 148Q584 153 586 153Q589 153 589 149Q589 141 581 130Q547 84 504.0 53.0Q461 22 412 2Q379 -11 335.5 -20.0Q292 -29 248 -29Z" fill="#B8892B"/><g transform="translate(402.7,0.0)"><path d="M178 -348Q140 -348 99.5 -331.5Q59 -315 42 -279Q35 -266 33.5 -251.5Q32 -237 32 -223V-212Q32 -204 34.0 -197.5Q36 -191 44 -191Q46 -191 46 -193Q46 -199 45.0 -205.0Q44 -211 44 -218Q44 -264 73.5 -288.0Q103 -312 147 -312Q210 -312 263.0 -281.0Q316 -250 359 -196Q401 -144 427.5 -94.5Q454 -45 474.0 6.0Q494 57 515 111Q489 72 443.0 39.5Q397 7 343.5 -12.5Q290 -32 240 -32Q187 -32 140.5 -13.5Q94 5 66.0 42.0Q38 79 38 135Q38 200 63.0 262.0Q88 324 130.0 377.5Q172 431 224 470Q270 505 330.5 527.0Q391 549 451 549Q476 549 498.0 545.5Q520 542 543 531Q563 522 575.0 508.5Q587 495 587 478Q587 476 587.0 473.0Q587 470 586 468Q582 452 567.5 431.5Q553 411 545 389Q544 385 534.0 382.5Q524 380 526 384Q534 397 538.5 416.0Q543 435 543 454Q543 468 540.5 480.5Q538 493 532 502Q522 520 501.0 527.0Q480 534 456 534Q433 534 410.0 529.0Q387 524 370 518Q312 497 259 452Q212 411 175.5 357.0Q139 303 118.0 246.0Q97 189 97 137Q97 84 117.5 51.0Q138 18 172.0 2.5Q206 -13 245 -13Q326 -13 387.5 24.5Q449 62 492.0 123.0Q535 184 558 254H455Q443 254 422.0 252.5Q401 251 379.0 245.5Q357 240 342.0 228.0Q327 216 327 195Q327 188 329.0 180.5Q331 173 332 169L323 163Q316 176 306.5 190.5Q297 205 296 214Q295 222 297.0 235.0Q299 248 310 258Q322 269 344.5 272.5Q367 276 391 276Q413 276 433.0 274.5Q453 273 465 273H655L644 261Q630 261 613.0 256.5Q596 252 585 238Q563 210 551.5 175.0Q540 140 528 101Q508 30 489.0 -38.5Q470 -107 438.5 -168.5Q407 -230 347 -282Q315 -309 267.0 -328.5Q219 -348 178 -348Z" fill="#B8892B"/></g></g></svg></div>
+        <h1 class="names display">Christina<span class="amp">&amp;</span>Gayos</h1>
+        <p class="subtitle">request the honour of your presence at their engagement</p>
+        <div class="hero-date">09 · 09 · 2026</div>
+        <div class="hero-venue">KTCM Parish Hall &amp; Auditorium, Kaviyoor</div>
+      </div>
     </div>
-
-    <h1 class="names display">Christina<span class="amp">&amp;</span>Gayos</h1>
-    <p class="subtitle">request the honour of your presence at their engagement</p>
-    <div class="hero-date">09 · 09 · 2026</div>
-    <div class="hero-venue">KTCM Parish Hall &amp; Auditorium, Kaviyoor</div>
-
     <div class="scroll-cue"><span>SCROLL</span><span>↓</span></div>
   </section>
 
   <!-- COUNTDOWN -->
   <section>
+    <img class="watermark wm-centre" src="floral-hero.png" alt="" aria-hidden="true">
     <div class="reveal">
-      <div class="countdown-label">Counting Down</div>
+      <div class="eyebrow-s">Counting Down</div>
       <div class="countdown-title">to the day we begin our forever</div>
+      <img class="divider-img" src="floral-divider.png" alt="" aria-hidden="true">
       <div class="countdown-grid" id="countdown">
         <div class="count-unit"><div class="count-num" id="cd-days">--</div><div class="count-tag">Days</div></div>
         <div class="count-sep">:</div>
@@ -227,6 +246,7 @@
 
   <!-- VERSE -->
   <section class="verse-section">
+    <img class="watermark wm-centre" src="floral-hero.png" alt="" aria-hidden="true">
     <div class="reveal">
       <div class="verse-mark">&ldquo;</div>
       <p class="verse-text">What therefore God has joined together,<br>let no one separate.</p>
@@ -234,11 +254,12 @@
     </div>
   </section>
 
-  <!-- INVITATION -->
+  <!-- DETAILS -->
   <section>
     <div class="reveal">
-      <div class="invite-eyebrow">You Are Cordially Invited</div>
-      <h2 class="invite-heading">Together With Their Families</h2>
+      <div class="eyebrow-s">You Are Cordially Invited</div>
+      <h2 class="heading">Together With Their Families</h2>
+      <img class="divider-img" src="floral-divider.png" alt="" aria-hidden="true">
       <p class="invite-body">We joyfully invite you to witness and bless the engagement of</p>
       <p class="invite-names">Christina &amp; Gayos</p>
 
@@ -254,24 +275,24 @@
 
       <div class="btn-row">
         <a class="btn" href="https://maps.app.goo.gl/HmYXaK5AnuU94i2M6?g_st=aw" target="_blank" rel="noopener">VIEW ON MAP</a>
-        <!-- REPLACE the number below with the real WhatsApp contact, digits only with country code -->
-        <a class="btn solid" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">MESSAGE US</a>
       </div>
     </div>
   </section>
 
   <!-- FAMILIES -->
   <section>
+    <img class="watermark wm-corner" src="floral-hero.png" alt="" aria-hidden="true">
     <div class="reveal">
-      <div class="invite-eyebrow">Our Families</div>
-      <h2 class="invite-heading">With Love &amp; Blessings</h2>
+      <div class="eyebrow-s">Our Families</div>
+      <h2 class="heading">With Love &amp; Blessings</h2>
+      <img class="divider-img" src="floral-divider.png" alt="" aria-hidden="true">
       <div class="families-grid">
-        <div class="family-block">
+        <div>
           <div class="who">Bride's Family</div>
           <div class="parent-line">Fr. Samuel Mathew</div>
           <div class="parent-line">Mrs. Sosamma Mathew</div>
         </div>
-        <div class="family-block">
+        <div>
           <div class="who">Groom's Family</div>
           <div class="parent-line">Mr. Soly Varghese</div>
           <div class="parent-line">Mrs. Mini N V</div>
@@ -280,19 +301,18 @@
     </div>
   </section>
 
-  <!-- WISHES WALL -->
+  <!-- WISHES -->
   <section>
     <div class="reveal">
-      <div class="invite-eyebrow">Send Your Blessings</div>
-      <h2 class="invite-heading">Leave a Wish</h2>
-
+      <div class="eyebrow-s">Send Your Blessings</div>
+      <h2 class="heading">Leave a Wish</h2>
+      <img class="divider-img" src="floral-divider.png" alt="" aria-hidden="true">
       <form class="wish-form" id="wishForm">
         <input type="text" id="wishName" placeholder="Your name" maxlength="60" required>
-        <textarea id="wishMessage" placeholder="Write your wishes for Christina & Gayos" maxlength="300" required></textarea>
+        <textarea id="wishMessage" placeholder="Write your wishes for the happy couple" maxlength="300" required></textarea>
         <button class="btn solid" type="submit">SEND WISH</button>
         <div class="wish-status" id="wishStatus"></div>
       </form>
-
       <div class="wishes-list" id="wishesList"></div>
       <div class="wishes-empty" id="wishesEmpty" style="display:none;">Be the first to leave a wish.</div>
     </div>
@@ -300,28 +320,20 @@
 
   <!-- FOOTER -->
   <section class="footer">
+    <img class="watermark wm-flip" src="floral-hero.png" alt="" aria-hidden="true">
     <div class="reveal">
-      <div class="monogram">
-        <svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg">
-          <g stroke="#B8892B" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M187.7,142.0 A78,92 -8 1,1 149.0,70.3"/>
-            <path d="M262.0,151.1 A68,80 -5 1,1 229.0,95.7"/>
-            <path d="M222,220 C248,238 278,228 281,196 C283,174 262,163 246,180"/>
-          </g>
-        </svg>
-      </div>
+      <div class="monogram"><svg class="mono-svg" viewBox="0 0 1140 1017" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(22.0,609.0) scale(1,-1)"><path d="M248 -29Q195 -29 146.5 -13.5Q98 2 68.0 38.0Q38 74 38 135Q38 200 63.0 262.0Q88 324 130.0 377.5Q172 431 224 470Q270 505 330.5 527.0Q391 549 451 549Q476 549 498.0 545.5Q520 542 543 531Q563 522 575.0 508.5Q587 495 587 478Q587 476 587.0 473.0Q587 470 586 468Q582 452 567.5 431.5Q553 411 545 389Q544 385 534.0 382.5Q524 380 526 384Q534 397 538.5 416.0Q543 435 543 454Q543 468 540.5 480.5Q538 493 532 502Q522 520 501.0 527.0Q480 534 456 534Q433 534 410.0 529.0Q387 524 370 518Q312 497 259 452Q212 411 175.5 357.0Q139 303 118.0 246.0Q97 189 97 137Q97 84 120.0 53.0Q143 22 180.0 9.0Q217 -4 260 -4Q298 -4 335.5 4.0Q373 12 404 24Q457 44 499.5 73.0Q542 102 579 148Q584 153 586 153Q589 153 589 149Q589 141 581 130Q547 84 504.0 53.0Q461 22 412 2Q379 -11 335.5 -20.0Q292 -29 248 -29Z" fill="#B8892B"/><g transform="translate(402.7,0.0)"><path d="M178 -348Q140 -348 99.5 -331.5Q59 -315 42 -279Q35 -266 33.5 -251.5Q32 -237 32 -223V-212Q32 -204 34.0 -197.5Q36 -191 44 -191Q46 -191 46 -193Q46 -199 45.0 -205.0Q44 -211 44 -218Q44 -264 73.5 -288.0Q103 -312 147 -312Q210 -312 263.0 -281.0Q316 -250 359 -196Q401 -144 427.5 -94.5Q454 -45 474.0 6.0Q494 57 515 111Q489 72 443.0 39.5Q397 7 343.5 -12.5Q290 -32 240 -32Q187 -32 140.5 -13.5Q94 5 66.0 42.0Q38 79 38 135Q38 200 63.0 262.0Q88 324 130.0 377.5Q172 431 224 470Q270 505 330.5 527.0Q391 549 451 549Q476 549 498.0 545.5Q520 542 543 531Q563 522 575.0 508.5Q587 495 587 478Q587 476 587.0 473.0Q587 470 586 468Q582 452 567.5 431.5Q553 411 545 389Q544 385 534.0 382.5Q524 380 526 384Q534 397 538.5 416.0Q543 435 543 454Q543 468 540.5 480.5Q538 493 532 502Q522 520 501.0 527.0Q480 534 456 534Q433 534 410.0 529.0Q387 524 370 518Q312 497 259 452Q212 411 175.5 357.0Q139 303 118.0 246.0Q97 189 97 137Q97 84 117.5 51.0Q138 18 172.0 2.5Q206 -13 245 -13Q326 -13 387.5 24.5Q449 62 492.0 123.0Q535 184 558 254H455Q443 254 422.0 252.5Q401 251 379.0 245.5Q357 240 342.0 228.0Q327 216 327 195Q327 188 329.0 180.5Q331 173 332 169L323 163Q316 176 306.5 190.5Q297 205 296 214Q295 222 297.0 235.0Q299 248 310 258Q322 269 344.5 272.5Q367 276 391 276Q413 276 433.0 274.5Q453 273 465 273H655L644 261Q630 261 613.0 256.5Q596 252 585 238Q563 210 551.5 175.0Q540 140 528 101Q508 30 489.0 -38.5Q470 -107 438.5 -168.5Q407 -230 347 -282Q315 -309 267.0 -328.5Q219 -348 178 -348Z" fill="#B8892B"/></g></g></svg></div>
       <div class="footer-names display">Christina &amp; Gayos</div>
       <div class="footer-date">09 SEPTEMBER 2026 &middot; KAVIYOOR, KERALA</div>
+      <img class="divider-img" src="floral-divider.png" alt="" aria-hidden="true">
       <div class="footer-note">With gratitude for your presence and prayers</div>
     </div>
   </section>
 
 <script>
-  // ---- Countdown ----
   var target = new Date("2026-09-09T11:00:00+05:30").getTime();
   function tick(){
-    var now = new Date().getTime();
-    var diff = target - now;
+    var diff = target - new Date().getTime();
     var d = document.getElementById('cd-days'), h = document.getElementById('cd-hours'),
         m = document.getElementById('cd-mins'), s = document.getElementById('cd-secs');
     if(diff <= 0){ d.textContent='0'; h.textContent='00'; m.textContent='00'; s.textContent='00'; return; }
@@ -332,20 +344,18 @@
   }
   tick(); setInterval(tick, 1000);
 
-  // ---- Scroll reveal ----
   var reveals = document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){ entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.2 });
+    }, { threshold: 0.15 });
     reveals.forEach(function(el){ io.observe(el); });
   } else {
     reveals.forEach(function(el){ el.classList.add('is-visible'); });
   }
 
-  // ---- Wishes wall ----
   var wishesList = document.getElementById('wishesList');
   var wishesEmpty = document.getElementById('wishesEmpty');
   var wishForm = document.getElementById('wishForm');
@@ -356,29 +366,26 @@
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
     });
   }
-
   function renderWishes(wishes){
     wishesList.innerHTML = '';
-    if(!wishes || wishes.length === 0){
-      wishesEmpty.style.display = 'block';
-      return;
-    }
+    if(!wishes || wishes.length === 0){ wishesEmpty.style.display = 'block'; return; }
     wishesEmpty.style.display = 'none';
     wishes.forEach(function(w){
-      var card = document.createElement('div');
-      card.className = 'wish-card';
-      card.innerHTML =
-        '<div class="wish-name">' + escapeHtml(w.name) + '</div>' +
-        '<div class="wish-msg">' + escapeHtml(w.message) + '</div>';
-      wishesList.appendChild(card);
+      var c = document.createElement('div');
+      c.className = 'wish-card';
+      c.innerHTML = '<div class="wish-name">' + escapeHtml(w.name) + '</div>' +
+                    '<div class="wish-msg">' + escapeHtml(w.message) + '</div>';
+      wishesList.appendChild(c);
     });
   }
-
   function loadWishes(){
     fetch('/api/wishes')
       .then(function(r){ return r.json(); })
-      .then(function(data){ renderWishes(data.wishes || []); })
-      .catch(function(){ wishesEmpty.textContent = 'Could not load wishes right now.'; wishesEmpty.style.display = 'block'; });
+      .then(function(d){ renderWishes(d.wishes || []); })
+      .catch(function(){
+        wishesEmpty.textContent = 'Could not load wishes right now.';
+        wishesEmpty.style.display = 'block';
+      });
   }
   loadWishes();
 
@@ -387,16 +394,13 @@
     var name = document.getElementById('wishName').value.trim();
     var message = document.getElementById('wishMessage').value.trim();
     if(!name || !message){ return; }
-
     wishStatus.textContent = 'Sending...';
     wishStatus.classList.remove('error');
-
     fetch('/api/wishes', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: name, message: message })
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ name:name, message:message })
     })
-      .then(function(r){ return r.json().then(function(data){ return { ok: r.ok, data: data }; }); })
+      .then(function(r){ return r.json().then(function(d){ return {ok:r.ok, data:d}; }); })
       .then(function(res){
         if(!res.ok){ throw new Error(res.data.error || 'Something went wrong.'); }
         wishForm.reset();
