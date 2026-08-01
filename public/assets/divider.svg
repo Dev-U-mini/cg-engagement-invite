@@ -1,30 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 30" fill="none" aria-hidden="true">
-  <!-- Center diamond -->
-  <path d="M200 4 L206 15 L200 26 L194 15 Z" fill="#B8892B" opacity="0.55"/>
-  <!-- Inner accent -->
-  <path d="M200 8 L203.5 15 L200 22 L196.5 15 Z" fill="#B8892B" opacity="0.3"/>
-
-  <!-- Left scrollwork -->
-  <path d="M191 15 Q178 15 173 7.5 Q168 0 155 0 Q142 0 137 7.5 Q132 15 122 15" stroke="#B8892B" stroke-width="1" opacity="0.5" fill="none"/>
-  <path d="M122 15 Q112 15 108 11" stroke="#B8892B" stroke-width="0.8" opacity="0.35" fill="none"/>
-  <!-- Left lower echo -->
-  <path d="M188 15 Q178 15 174 20 Q170 25 160 25 Q150 25 146 20 Q142 15 135 15" stroke="#B8892B" stroke-width="0.6" opacity="0.2" fill="none"/>
-
-  <!-- Right scrollwork -->
-  <path d="M209 15 Q222 15 227 7.5 Q232 0 245 0 Q258 0 263 7.5 Q268 15 278 15" stroke="#B8892B" stroke-width="1" opacity="0.5" fill="none"/>
-  <path d="M278 15 Q288 15 292 11" stroke="#B8892B" stroke-width="0.8" opacity="0.35" fill="none"/>
-  <!-- Right lower echo -->
-  <path d="M212 15 Q222 15 226 20 Q230 25 240 25 Q250 25 254 20 Q258 15 265 15" stroke="#B8892B" stroke-width="0.6" opacity="0.2" fill="none"/>
-
-  <!-- Extending lines -->
-  <line x1="40" y1="15" x2="108" y2="15" stroke="#B8892B" stroke-width="0.4" opacity="0.22"/>
-  <line x1="292" y1="15" x2="360" y2="15" stroke="#B8892B" stroke-width="0.4" opacity="0.22"/>
-
-  <!-- End ornaments -->
-  <circle cx="40" cy="15" r="1.8" fill="#B8892B" opacity="0.3"/>
-  <circle cx="360" cy="15" r="1.8" fill="#B8892B" opacity="0.3"/>
-
-  <!-- Tiny accent dots near scrolls -->
-  <circle cx="118" cy="8" r="1" fill="#B8892B" opacity="0.2"/>
-  <circle cx="282" cy="8" r="1" fill="#B8892B" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 36" fill="none" aria-hidden="true">
+  <g stroke="#B8892B" stroke-width="1.1" stroke-linecap="round">
+    <path d="M18 18 H132"/>
+    <path d="M188 18 H302"/>
+    <!-- left leaf sprig -->
+    <path d="M98 18 C88 10, 76 9, 66 13 C76 17, 88 17, 98 18 Z" fill="#D9B872" stroke="none" opacity="0.85"/>
+    <path d="M112 18 C104 24, 94 26, 85 23 C94 20, 104 19, 112 18 Z" fill="#B8892B" stroke="none" opacity="0.7"/>
+    <!-- right leaf sprig -->
+    <path d="M222 18 C232 10, 244 9, 254 13 C244 17, 232 17, 222 18 Z" fill="#D9B872" stroke="none" opacity="0.85"/>
+    <path d="M208 18 C216 24, 226 26, 235 23 C226 20, 216 19, 208 18 Z" fill="#B8892B" stroke="none" opacity="0.7"/>
+  </g>
+  <!-- centre diamond + dots -->
+  <rect x="155" y="13" width="10" height="10" transform="rotate(45 160 18)" fill="none" stroke="#B8892B" stroke-width="1.1"/>
+  <circle cx="160" cy="18" r="1.8" fill="#6E2A35"/>
+  <circle cx="141" cy="18" r="1.4" fill="#B8892B"/>
+  <circle cx="179" cy="18" r="1.4" fill="#B8892B"/>
 </svg>

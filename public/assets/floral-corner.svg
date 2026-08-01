@@ -1,52 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" aria-hidden="true">
-  <g fill="#B8892B" stroke="#B8892B">
-    <!-- Main curving stem -->
-    <path d="M235 5 Q220 18 200 40 Q178 65 150 95 Q120 128 88 155 Q58 180 30 200 Q15 210 5 235"
-          stroke-width="1.4" fill="none" opacity="0.7"/>
-
-    <!-- Secondary branch from top -->
-    <path d="M210 28 Q198 22 190 32" stroke-width="0.9" fill="none" opacity="0.5"/>
-    <!-- Leaf pair at branch 1 -->
-    <path d="M200 22 Q192 15 188 25 Q193 30 200 22" stroke="none" opacity="0.6"/>
-    <path d="M195 30 Q186 28 186 38 Q192 37 195 30" stroke="none" opacity="0.45"/>
-
-    <!-- Branch 2 -->
-    <path d="M172 58 Q158 48 148 60" stroke-width="0.9" fill="none" opacity="0.5"/>
-    <!-- Leaf pair at branch 2 -->
-    <path d="M162 50 Q153 42 149 54 Q155 58 162 50" stroke="none" opacity="0.55"/>
-    <path d="M155 58 Q145 56 144 67 Q151 65 155 58" stroke="none" opacity="0.4"/>
-
-    <!-- Branch 3 -->
-    <path d="M130 105 Q115 96 108 108" stroke-width="0.9" fill="none" opacity="0.45"/>
-    <!-- Leaf pair at branch 3 -->
-    <path d="M120 98 Q110 90 108 103 Q114 106 120 98" stroke="none" opacity="0.5"/>
-    <path d="M114 106 Q104 108 106 118 Q112 115 114 106" stroke="none" opacity="0.4"/>
-
-    <!-- Branch 4 -->
-    <path d="M78 148 Q64 140 58 152" stroke-width="0.8" fill="none" opacity="0.4"/>
-    <!-- Leaf at branch 4 -->
-    <path d="M68 142 Q58 135 56 148 Q62 150 68 142" stroke="none" opacity="0.5"/>
-
-    <!-- Branch 5 (lower) -->
-    <path d="M40 190 Q28 185 24 195" stroke-width="0.7" fill="none" opacity="0.35"/>
-    <!-- Leaf at branch 5 -->
-    <path d="M32 186 Q24 180 22 192 Q28 193 32 186" stroke="none" opacity="0.45"/>
-
-    <!-- Berry/dot accents along the vine -->
-    <circle cx="195" cy="36" r="2.5" stroke="none" opacity="0.4"/>
-    <circle cx="152" cy="65" r="2" stroke="none" opacity="0.35"/>
-    <circle cx="112" cy="114" r="2.5" stroke="none" opacity="0.3"/>
-    <circle cx="60" cy="157" r="2" stroke="none" opacity="0.35"/>
-    <circle cx="25" cy="200" r="2" stroke="none" opacity="0.3"/>
-
-    <!-- Tiny top accent -->
-    <path d="M228 10 Q222 5 220 14 Q224 15 228 10" stroke="none" opacity="0.5"/>
-    <!-- Tiny bottom accent -->
-    <path d="M12 225 Q6 222 6 232 Q10 230 12 225" stroke="none" opacity="0.4"/>
-
-    <!-- Wispy tendril near top -->
-    <path d="M218 20 Q225 15 230 18" stroke-width="0.5" fill="none" opacity="0.3"/>
-    <!-- Wispy tendril near bottom -->
-    <path d="M18 215 Q12 220 8 218" stroke-width="0.5" fill="none" opacity="0.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+  <g stroke="#B8892B" stroke-width="1.4" stroke-linecap="round" fill="none">
+    <!-- main arcing stem from the corner -->
+    <path d="M14 206 C30 150, 52 104, 96 68 C128 42, 164 26, 204 20"/>
+    <!-- secondary stem -->
+    <path d="M16 200 C48 176, 78 156, 112 142 C142 130, 172 124, 200 124" opacity="0.7"/>
+    <!-- leaves on main stem -->
+    <path d="M60 122 C48 106, 46 90, 52 74 C64 86, 68 104, 60 122 Z" fill="#93A484" stroke="none" opacity="0.55"/>
+    <path d="M96 84 C86 70, 84 56, 90 42 C102 52, 106 68, 96 84 Z" fill="#D9B872" stroke="none" opacity="0.65"/>
+    <path d="M140 52 C134 38, 136 26, 146 16 C154 28, 152 42, 140 52 Z" fill="#93A484" stroke="none" opacity="0.5"/>
+    <path d="M74 106 C90 100, 106 100, 120 108 C106 116, 88 116, 74 106 Z" fill="#B8892B" stroke="none" opacity="0.4"/>
+    <!-- leaves on secondary stem -->
+    <path d="M132 136 C124 124, 124 112, 132 100 C142 110, 142 124, 132 136 Z" fill="#D9B872" stroke="none" opacity="0.5"/>
+    <path d="M168 122 C178 112, 190 108, 202 110 C194 122, 180 126, 168 122 Z" fill="#93A484" stroke="none" opacity="0.45"/>
+    <!-- small berries -->
+    <circle cx="176" cy="34" r="3.4" fill="#6E2A35" stroke="none" opacity="0.7"/>
+    <circle cx="188" cy="44" r="2.6" fill="#6E2A35" stroke="none" opacity="0.55"/>
+    <circle cx="196" cy="30" r="2.2" fill="#B8892B" stroke="none" opacity="0.6"/>
+    <circle cx="150" cy="146" r="2.8" fill="#6E2A35" stroke="none" opacity="0.5"/>
+    <circle cx="162" cy="156" r="2.1" fill="#B8892B" stroke="none" opacity="0.55"/>
+    <!-- five-petal blossom -->
+    <g transform="translate(44 168)" stroke="none">
+      <circle r="4" fill="#B8892B" opacity="0.8"/>
+      <ellipse cx="0" cy="-10" rx="4.6" ry="7" fill="#F5F0E5" stroke="#B8892B" stroke-width="1"/>
+      <ellipse cx="9.5" cy="-3" rx="4.6" ry="7" transform="rotate(72 9.5 -3)" fill="#F5F0E5" stroke="#B8892B" stroke-width="1"/>
+      <ellipse cx="6" cy="8" rx="4.6" ry="7" transform="rotate(144 6 8)" fill="#F5F0E5" stroke="#B8892B" stroke-width="1"/>
+      <ellipse cx="-6" cy="8" rx="4.6" ry="7" transform="rotate(216 -6 8)" fill="#F5F0E5" stroke="#B8892B" stroke-width="1"/>
+      <ellipse cx="-9.5" cy="-3" rx="4.6" ry="7" transform="rotate(288 -9.5 -3)" fill="#F5F0E5" stroke="#B8892B" stroke-width="1"/>
+    </g>
   </g>
 </svg>
